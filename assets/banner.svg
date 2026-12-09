@@ -1,0 +1,138 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Dasari Rishika — Curious about data. Driven to build.</title>
+  <desc id="banner-desc">Editorial dark-charcoal GitHub profile banner for Dasari Rishika, B.Tech Computer Science (Data Science) student at SVIT, Hyderabad, featuring a subtle forecasting and clustering motif.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C100E" />
+      <stop offset="58%" stop-color="#0F1512" />
+      <stop offset="100%" stop-color="#131C17" />
+    </linearGradient>
+
+    <radialGradient id="limeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 140) rotate(135) scale(360 250)">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#2E4A39" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0C100E" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="areaFill" x1="880" y1="138" x2="880" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="64" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A3E635" />
+      <stop offset="16%" stop-color="#4D7C5D" />
+      <stop offset="100%" stop-color="#1A261F" stop-opacity="0.2" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#233329" fill-opacity="0.55" />
+    </pattern>
+
+    <clipPath id="canvasClip">
+      <rect x="1" y="1" width="1198" height="338" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Canvas Background -->
+    <rect width="1200" height="340" fill="url(#bgGrad)" />
+    <rect width="1200" height="340" fill="url(#dotGrid)" />
+    <rect width="1200" height="340" fill="url(#limeGlow)" />
+
+    <!-- Left Typography & Identity -->
+    <!-- Eyebrow Status -->
+    <circle cx="70" cy="64" r="8" stroke="#A3E635" stroke-opacity="0.28" stroke-width="1.2" />
+    <circle cx="70" cy="64" r="3.5" fill="#A3E635" />
+    <text x="88" y="68" fill="#86EFAC" fill-opacity="0.82" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="2">
+      HYDERABAD, IN  ·  B.TECH CSE (DATA SCIENCE) · SVIT
+    </text>
+
+    <!-- Primary Display Name -->
+    <text x="64" y="142" fill="#F3F7F4" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2">
+      Dasari Rishika
+    </text>
+
+    <!-- Editorial Rule -->
+    <rect x="64" y="164" width="600" height="2" rx="1" fill="url(#accentRule)" />
+
+    <!-- Tagline -->
+    <text x="64" y="206" fill="#A3E635" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2">
+      Curious about data. Driven to build.
+    </text>
+
+    <!-- Domain Focus -->
+    <text x="64" y="242" fill="#9CA8A0" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400">
+      Data Analytics  ·  Machine Learning  ·  Practical Software Systems
+    </text>
+
+    <!-- Editorial Footer Coordinate -->
+    <text x="64" y="294" fill="#5D7064" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2">
+      GITHUB / rishikadasari16
+    </text>
+
+    <!-- Right Editorial Telemetry Card -->
+    <rect x="748" y="46" width="388" height="248" rx="12" fill="#0F1512" fill-opacity="0.92" stroke="#1F2E25" stroke-width="1.2" />
+
+    <!-- Panel Header -->
+    <circle cx="772" cy="67" r="4" fill="#2A3B31" />
+    <circle cx="786" cy="67" r="4" fill="#3C5947" />
+    <circle cx="800" cy="67" r="4" fill="#A3E635" />
+    <text x="1114" y="71" text-anchor="end" fill="#687D70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4">
+      RFM · FORECAST · ML
+    </text>
+    <line x1="749" y1="86" x2="1135" y2="86" stroke="#1B2820" stroke-width="1" />
+
+    <!-- Subtle Horizontal Plot Guides -->
+    <line x1="772" y1="126" x2="1112" y2="126" stroke="#18231C" stroke-width="1" />
+    <line x1="772" y1="168" x2="1112" y2="168" stroke="#18231C" stroke-width="1" />
+    <line x1="772" y1="210" x2="1112" y2="210" stroke="#18231C" stroke-width="1" />
+    <line x1="772" y1="252" x2="1112" y2="252" stroke="#223228" stroke-width="1" />
+
+    <!-- Forecast Horizon Divider -->
+    <line x1="986" y1="102" x2="986" y2="252" stroke="#2F4738" stroke-width="1.2" stroke-dasharray="4 4" />
+
+    <!-- Confidence Band for Forecast -->
+    <path d="M 986 146 C 1022 134, 1058 112, 1104 98 L 1104 128 C 1058 134, 1022 144, 986 146 Z" fill="#A3E635" fill-opacity="0.10" />
+
+    <!-- Historical Area Under Curve -->
+    <path d="M 776 234 C 808 230, 828 202, 862 206 C 896 210, 916 170, 948 174 C 966 176, 976 154, 986 146 L 986 252 L 776 252 Z" fill="url(#areaFill)" />
+
+    <!-- Historical Trend Line -->
+    <path d="M 776 234 C 808 230, 828 202, 862 206 C 896 210, 916 170, 948 174 C 966 176, 976 154, 986 146" stroke="#4ADE80" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Forecast Extension Line -->
+    <path d="M 986 146 C 1022 138, 1058 122, 1104 112" stroke="#A3E635" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 5" />
+
+    <!-- Cluster / Signal Nodes -->
+    <circle cx="814" cy="186" r="3" fill="#3A5B47" />
+    <circle cx="826" cy="176" r="2.5" fill="#4ADE80" fill-opacity="0.6" />
+    <circle cx="862" cy="206" r="3.5" fill="#4ADE80" />
+    <circle cx="910" cy="144" r="2.5" fill="#3A5B47" />
+    <circle cx="948" cy="174" r="3.5" fill="#4ADE80" />
+    <circle cx="1044" cy="182" r="3" fill="#3A5B47" />
+    <circle cx="1058" cy="172" r="2.5" fill="#A3E635" fill-opacity="0.55" />
+
+    <!-- Anchor Current Point -->
+    <circle cx="986" cy="146" r="9" fill="#A3E635" fill-opacity="0.16" />
+    <circle cx="986" cy="146" r="4.5" fill="#A3E635" stroke="#0F1512" stroke-width="1.5" />
+
+    <!-- Forecast Endpoint -->
+    <circle cx="1104" cy="112" r="4" fill="#BEF264" />
+
+    <!-- Axis Labels -->
+    <text x="776" y="272" fill="#5B6E62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10">
+      T-30
+    </text>
+    <text x="986" y="272" text-anchor="middle" fill="#A3E635" fill-opacity="0.85" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10">
+      NOW
+    </text>
+    <text x="1104" y="272" text-anchor="end" fill="#5B6E62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10">
+      T+7D
+    </text>
+  </g>
+
+  <!-- Outer Crisp Frame -->
+  <rect x="1" y="1" width="1198" height="338" rx="16" stroke="#1F2E25" stroke-width="1.5" />
+</svg>
